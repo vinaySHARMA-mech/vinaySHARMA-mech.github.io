@@ -32,11 +32,11 @@
   <p>My work runs along one line. First I develop and validate the physics: CFD and FEA solvers, fracture and fatigue criteria, and constitutive models for rubber. Then I build fast, trustworthy surrogates on top of that physics, as learned simulators and digital twins that conserve what physics conserves. The first half of that line comes from eight years at Michelin; the second from my PhD at EPFL.</p>
 </div></section>
 <div class="wrap">
-  <figure class="theme-media" style="margin:0 0 8px"><video class="" src="assets/video/research_overview.mp4" poster="assets/img/research_overview.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Animated overview of six research areas"></video><figcaption>Illustrative animations, computed for this site, of the systems I work on.</figcaption></figure>
+  <figure class="theme-media" style="margin:0 0 8px"><video class="" src="assets/video/research_overview.mp4" poster="assets/img/research_overview.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Animated overview of six research areas"></video><figcaption>Physics simulations (CFD, FEA, fracture, tyre) and learned-model results from my PhD (bearing, granular flow).</figcaption></figure>
 
   <h2 style="margin-top:48px">Computational mechanics</h2>
 <article class="theme" id="solvers">
-  <figure class="theme-media"><video class="" src="assets/video/anim_cfd.mp4" poster="assets/img/anim_cfd.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Kelvin-Helmholtz instability"></video><div class="pair"><video class="" src="assets/video/anim_fea.mp4" poster="assets/img/anim_fea.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vibrating cantilever mesh"></video><video class="" src="assets/video/coarse_step_stability.mp4" poster="assets/img/coarse_step_stability.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Explicit stability limit"></video></div><figcaption>Top: Kelvin–Helmholtz roll-up from a finite-volume HLL/MUSCL Euler solver. Bottom: FEA mesh dynamics and the explicit stability limit.</figcaption></figure>
+  <figure class="theme-media"><video class="" src="assets/video/anim_cfd.mp4" poster="assets/img/anim_cfd.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Kelvin-Helmholtz instability"></video><video class="" src="assets/video/fea_solver.mp4" poster="assets/img/fea_solver.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Continuum FEA cantilever simulation"></video><figcaption>Solver output. Top: Kelvin–Helmholtz roll-up from a finite-volume Euler solver (HLL flux, MUSCL). Bottom: a continuum finite-element cantilever loaded at the tip and then released, coloured by displacement.</figcaption></figure>
   <div>
     <div class="num">01</div>
     <h2>CFD and FEA solver development</h2>
@@ -65,7 +65,7 @@
 
   <h2 style="margin-top:56px">Scientific machine learning and digital twins (PhD, EPFL)</h2>
 <article class="theme" id="dynamical">
-  <figure class="theme-media"><video class="" src="assets/video/granular_flow.mp4" poster="assets/img/granular_flow.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Granular flow, ground truth vs prediction"></video><div class="pair"><video class="" src="assets/video/interaction_noncentral.mp4" poster="assets/img/interaction_noncentral.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Non-central interactions"></video><video class="" src="assets/video/protein.mp4" poster="assets/img/protein.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Protein dynamics"></video></div><figcaption>Red: DEM ground truth; blue: Dynami-CAL GraphNet rollout.</figcaption></figure>
+  <figure class="theme-media"><video class="" src="assets/video/granular_flow.mp4" poster="assets/img/granular_flow.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Granular flow, ground truth vs prediction"></video><figcaption>Result. Red: DEM ground truth. Blue: Dynami-CAL GraphNet rollout.</figcaption></figure>
   <div>
     <div class="num">04</div>
     <h2>Learned simulators that obey the laws of physics</h2>
@@ -74,7 +74,7 @@
   </div>
 </article>
 <article class="theme" id="bearing">
-  <figure class="theme-media"><video class="" src="assets/video/bearing_gns_vs_equieuler.mp4" poster="assets/img/bearing_gns_vs_equieuler.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Black-box GNN vs Equi-Euler GraphNet"></video><video class="" src="assets/video/bearing_unseen_3000rpm.mp4" poster="assets/img/bearing_unseen_3000rpm.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Unseen operating condition"></video><figcaption>Top: a black-box GNN diverges while Equi-Euler GraphNet tracks the ground truth. Bottom: an unseen 19 kN, 3,000 rpm case.</figcaption></figure>
+  <figure class="theme-media"><video class="" src="assets/video/bearing_gns_vs_equieuler.mp4" poster="assets/img/bearing_gns_vs_equieuler.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Black-box GNN vs Equi-Euler GraphNet"></video><video class="" src="assets/video/bearing_unseen_3000rpm.mp4" poster="assets/img/bearing_unseen_3000rpm.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Unseen operating condition"></video><figcaption>Result. Top: a black-box GNN diverges while Equi-Euler GraphNet tracks the multiphysics ground truth. Bottom: a 15-roller bearing at 19 kN and 3,000 rpm, ground truth vs Equi-Euler GraphNet.</figcaption></figure>
   <div>
     <div class="num">05</div>
     <h2>Digital twin of industrial bearings, with SKF</h2>
@@ -83,7 +83,7 @@
   </div>
 </article>
 <article class="theme" id="newmark">
-  <figure class="theme-media"><video class="" src="assets/video/fea_cantilever.mp4" poster="assets/img/fea_cantilever.jpg" autoplay muted loop playsinline preload="metadata" aria-label="FEA cantilever rollout"></video><div class="pair"><video class="" src="assets/video/walking_gt_vs_pred.mp4" poster="assets/img/walking_gt_vs_pred.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Human walking"></video><img src="assets/img/joint_loads.jpg" alt="Inferred knee moments vs inverse dynamics" loading="lazy"></div></figure>
+  <figure class="theme-media"><video class="" src="assets/video/beam_rollout.mp4" poster="assets/img/beam_rollout.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Beam rollout, FEA ground truth vs prediction"></video><div class="pair"><video class="" src="assets/video/walking_gt_vs_pred.mp4" poster="assets/img/walking_gt_vs_pred.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Human walking, ground truth vs prediction"></video><img src="assets/img/joint_loads.jpg" alt="Inferred knee moments vs inverse dynamics" loading="lazy"></div><figcaption>Results. Top: FEA ground truth (left) vs learned rollout (right). Bottom left: walking, ground truth (blue) vs predicted (red). Bottom right: inferred knee moments against inverse dynamics.</figcaption></figure>
   <div>
     <div class="num">06</div>
     <h2>Coarse time steps and hidden internal forces</h2>
