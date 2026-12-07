@@ -1,20 +1,29 @@
 # vinaySHARMA-mech.github.io
 
-Personal website of Vinay Sharma: <https://vinaysharma-mech.github.io>
+Personal academic website of Vinay Sharma, served by GitHub Pages at <https://vinaySHARMA-mech.github.io>.
 
-Static HTML/CSS/JS served by GitHub Pages; no build service needed.
+Plain static HTML/CSS/JS with no build step and no framework (`.nojekyll` turns off Jekyll).
+
+| Page | File |
+|---|---|
+| About: bio, research slideshow, overview animation, news, selected publications | `index.html` |
+| Research themes | `research.html` |
+| Publications and patents | `publications.html` |
+| Talks, press and awards | `talks.html` |
+| Teaching and mentoring | `teaching.html` |
+| CV | `assets/pdf/Vinay_Sharma_CV.pdf` |
+
+## Assets
+
+- `assets/video/*.mp4`: looping animations shown on the pages. Results come from the PhD defense slides; the `anim_*` and `research_overview` clips are illustrative simulations rendered for this site.
+- `assets/img/*.jpg`: poster frames and still figures.
+- `assets/gif/*.gif`: GIF versions of the overview animations, for use in slides and social posts.
 
 ## Editing
 
-All page text (bio, news, publications, talks, teaching) lives in `tools/build.py`.
-Edit it, then regenerate the pages:
+- **News:** add an `<li>` at the top of the `<ul class="news">` list in `index.html`.
+- **Publication:** copy an existing `<li class="pub">` block in `publications.html`. Also copy it to `index.html` if it should appear under "Selected publications".
+- **CV:** replace `assets/pdf/Vinay_Sharma_CV.pdf`, keeping the same file name.
+- Every page has its own copy of the header and footer, so a nav change has to be made in all five HTML files.
 
-    python3 tools/build.py
-
-Commit the changed `.html` files together with `tools/build.py`.
-
-- CV: replace `assets/pdf/Vinay_Sharma_CV.pdf`, keeping the file name.
-- Animations: `assets/video/*.mp4` with a poster image of the same name in `assets/img/`.
-- Preview locally: `python3 -m http.server`, then open <http://localhost:8000>.
-
-The previous design is kept on the `v1-original` branch.
+Preview locally with `python3 -m http.server` and open <http://localhost:8000>.

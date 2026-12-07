@@ -3,81 +3,126 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research | Vinay Sharma</title>
-<meta name="description" content="Research of Vinay Sharma: CFD and FEA solvers, fracture, rubber and tyre modelling, and physics-consistent machine learning.">
-<meta name="author" content="Vinay Sharma">
-<meta property="og:title" content="Research | Vinay Sharma">
-<meta property="og:description" content="Research of Vinay Sharma: CFD and FEA solvers, fracture, rubber and tyre modelling, and physics-consistent machine learning.">
-<meta property="og:image" content="https://vinaysharma-mech.github.io/assets/img/profile.jpg">
-<link rel="icon" href="assets/img/favicon.png">
+<title>Research · Vinay Sharma</title>
+<meta name="description" content="CFD and FEA solvers, fracture and fatigue, rubber and tyre material modelling, physics-consistent learned simulators and digital twins.">
+<meta property="og:title" content="Research · Vinay Sharma">
+<meta property="og:description" content="CFD and FEA solvers, fracture and fatigue, rubber and tyre material modelling, physics-consistent learned simulators and digital twins.">
+<meta property="og:image" content="assets/img/research_overview.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a68'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3EVS%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<script>(function(){var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;})();</script>
 </head>
 <body>
-<header class="top">
-  <div class="container top-inner">
-    <a class="site-name" href="index.html">Vinay Sharma</a>
-    <nav>
-      <a href="index.html">About</a>
-      <a href="research.html" class="current">Research</a>
-      <a href="publications.html">Publications</a>
-      <a href="talks.html">Talks</a>
-      <a href="teaching.html">Teaching</a>
-      <a href="assets/pdf/Vinay_Sharma_CV.pdf" target="_blank" rel="noopener">CV</a>
-    </nav>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Vinay Sharma<span>.</span></a>
+    <nav class="nav" id="nav"><a href="index.html">About</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="talks.html">Talks &amp; Awards</a><a href="teaching.html">Teaching</a><a href="assets/pdf/Vinay_Sharma_CV.pdf" target="_blank" rel="noopener">CV</a></nav>
+    <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <button class="icon-btn" id="theme-btn" aria-label="Toggle dark mode"><svg class="theme-icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="theme-icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
   </div>
 </header>
-<main class="container">
+<main>
 
-<h1>Research</h1>
-<p>I build simulation methods for mechanical systems. Part of this is classical computational mechanics: solvers, fracture and fatigue, and material models, mostly developed during eight years at Michelin. The other part, from my PhD at EPFL, is machine learning models that keep the physics of those systems intact, so that they can be trusted outside the conditions they were trained on.</p>
+<section class="page-head"><div class="wrap">
+  <div class="kicker">Research</div>
+  <h1>From numerical solvers to digital twins</h1>
+  <p>My work runs along one line. First I develop and validate the physics: CFD and FEA solvers, fracture and fatigue criteria, and constitutive models for rubber. Then I build fast, trustworthy surrogates on top of that physics, as learned simulators and digital twins that conserve what physics conserves. The first half of that line comes from eight years at Michelin; the second from my PhD at EPFL.</p>
+</div></section>
+<div class="wrap">
+  <figure class="theme-media" style="margin:0 0 8px"><video class="" src="assets/video/research_overview.mp4" poster="assets/img/research_overview.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Animated overview of six research areas"></video><figcaption>Physics simulations (CFD, FEA, fracture, tyre) and learned-model results from my PhD (bearing, granular flow).</figcaption></figure>
 
-<figure class="wide"><video src="assets/video/research_overview.mp4" poster="assets/img/research_overview.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Overview animation"></video><figcaption>Top row and tyre panel: solver output and illustrations. Bearing and granular panels: ground truth against learned models.</figcaption></figure>
+  <h2 style="margin-top:48px">Computational mechanics</h2>
+<article class="theme" id="solvers">
+  <figure class="theme-media"><video class="" src="assets/video/anim_cfd.mp4" poster="assets/img/anim_cfd.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Kelvin-Helmholtz instability"></video><video class="" src="assets/video/fea_solver.mp4" poster="assets/img/fea_solver.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Continuum FEA cantilever simulation"></video><figcaption>Solver output. Top: Kelvin–Helmholtz roll-up from a finite-volume Euler solver (HLL flux, MUSCL). Bottom: a continuum finite-element cantilever loaded at the tip and then released, coloured by displacement.</figcaption></figure>
+  <div>
+    <div class="num">01</div>
+    <h2>CFD and FEA solver development</h2>
+    <ul class="pse"><li><b>Problem</b><span>Engineering decisions rest on solvers that are accurate, stable and fast, for both fluids and structures.</span></li><li><b>Approach</b><span>At IIT Bombay I developed a genuinely multidimensional, convective–pressure flux-split Riemann solver for the compressible Euler equations. Since then I have worked on finite-element and finite-volume methods, explicit and implicit time integration, and multibody dynamics, using ABAQUS, FEniCS, LAMMPS, MFiX, Michelin's in-house solver and my own C++ and Python codes.</span></li><li><b>Result</b><span>Published in the Journal of Computational Physics (2015). The same solver thinking runs through my learned simulators: the Newmark-β graph network follows the implicit time-stepping of an FEA solver.</span></li></ul>
+    <div class="btns"><a class="btn hl" href="https://doi.org/10.1016/j.jcp.2015.05.039" target="_blank" rel="noopener">JCP paper</a><a class="btn" href="publications.html#newmark">Newmark-β GNN</a></div>
+  </div>
+</article>
+<article class="theme" id="fracture">
+  <figure class="theme-media"><video class="" src="assets/video/anim_fracture.mp4" poster="assets/img/anim_fracture.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Fatigue crack growth"></video><figcaption>Illustration: crack-tip stress under cyclic Mode-I loading, and crack growth over load cycles.</figcaption></figure>
+  <div>
+    <div class="num">02</div>
+    <h2>Fracture, fatigue and rupture</h2>
+    <ul class="pse"><li><b>Problem</b><span>Tyre cracks and ruptures under severe impact are costly to find by building and testing each design.</span></li><li><b>Approach</b><span>I led 12 engineers in India, France and Spain on large-deformation rupture simulation in ABAQUS Explicit and Michelin's in-house solver, a EUR 400k international project. I also wrote crack-simulation software with a graphical interface that predicts the mileage before cracks start, and where and in which direction they form.</span></li><li><b>Result</b><span>The simulations were validated against physical tests and adopted in tyre design. The crack software is deployed across Michelin sites; it saved about EUR 0.5 M in one concept project and won the Michelin Trendsetter Award (2020). I am a member of Michelin's worldwide expert network on fracture mechanics.</span></li></ul>
+    <div class="btns"><a class="btn" href="talks.html">Talks &amp; awards</a></div>
+  </div>
+</article>
+<article class="theme" id="materials">
+  <figure class="theme-media"><video class="" src="assets/video/anim_tyre.mp4" poster="assets/img/anim_tyre.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Rolling tyre and rubber hysteresis"></video><figcaption>Illustration: a rolling tyre with its contact patch, and the hysteresis loop of a tread element.</figcaption></figure>
+  <div>
+    <div class="num">03</div>
+    <h2>Rubber and tyre material modelling</h2>
+    <ul class="pse"><li><b>Problem</b><span>Rubber changes as it cures, heats up and ages, and simple material models miss this. Detailed tyre simulations are also too slow for real-time use.</span></li><li><b>Approach</b><span>I developed constitutive models for curing, time-dependent (viscoelastic) stiffness and ageing under heat, load and oxygen. I also built a real-time tyre digital twin, a reduced-order model trained on finite-element data, and a physics-informed graph network that predicts tyre endurance directly, with automated design search.</span></li><li><b>Result</b><span>Endurance prediction went from a 4-day simulation to real time, with 95% accuracy against physical tests. This was an early industrial use of physics-informed ML. I started and co-supervised a Michelin-supported joint PhD on rubber ageing at the IIT Bombay–Monash Research Academy.</span></li></ul>
+    <div class="btns"></div>
+  </div>
+</article>
 
-<h2>Computational mechanics</h2>
-<section class="rsec" id="solvers">
-<h3>CFD and FEA solvers</h3>
-<figure><video src="assets/video/anim_cfd.mp4" poster="assets/img/anim_cfd.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Kelvin-Helmholtz instability"></video><video src="assets/video/fea_solver.mp4" poster="assets/img/fea_solver.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Finite-element cantilever"></video><figcaption>Top: Kelvin–Helmholtz instability from a finite-volume Euler solver. Bottom: finite-element cantilever loaded at the tip and released, coloured by displacement.</figcaption></figure>
-<div><p>For my M.Tech. at IIT Bombay I developed a multidimensional Riemann solver for the compressible Euler equations that splits the convective and pressure fluxes. It was published in the <a href="https://doi.org/10.1016/j.jcp.2015.05.039">Journal of Computational Physics</a>. Since then I have worked with finite-element and finite-volume methods, explicit and implicit time integration and multibody dynamics, using ABAQUS, FEniCS, LAMMPS, MFiX, Michelin's in-house solver, and my own C++ and Python codes.</p></div>
-</section>
-<section class="rsec" id="fracture">
-<h3>Fracture, fatigue and rupture</h3>
-<figure><video src="assets/video/anim_fracture.mp4" poster="assets/img/anim_fracture.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Fatigue crack growth"></video><figcaption>Illustration: crack-tip stress under cyclic loading, and crack length against load cycles.</figcaption></figure>
-<div><p>At Michelin I led a EUR 400k project with 12 engineers in India, France and Spain on rupture of tyres under severe impact, simulated with ABAQUS Explicit and Michelin's in-house solver. The simulations were validated against physical tests and used in tyre design.</p><p>I also wrote crack simulation software, with a graphical interface, that predicts the mileage at which a crack starts, where it starts and which way it grows. A design team used it to rank concept designs without building and testing prototypes, saving about EUR 0.5 million, and it is now used across Michelin sites. The work received the Michelin Trendsetter Award in 2020. I designed a 4 km test track in Spain to reproduce road tread damage under controlled conditions, which is still in use, and I taught an advanced fracture course for senior researchers.</p></div>
-</section>
-<section class="rsec" id="materials">
-<h3>Rubber and tyre modelling</h3>
-<figure><video src="assets/video/anim_tyre.mp4" poster="assets/img/anim_tyre.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Rolling tyre and rubber hysteresis"></video><figcaption>Illustration: rolling tyre with its contact pressure, and the hysteresis loop of a tread element.</figcaption></figure>
-<div><p>Rubber changes as it cures, heats up and ages. I developed material models for curing, time-dependent stiffness and ageing under heat, load and oxygen, and started a Michelin-funded joint PhD on rubber ageing at the IIT Bombay–Monash Research Academy, which I co-supervised.</p><p>To make tyre simulation fast enough for design studies, I built a reduced-order model trained on finite-element data that predicts tyre deformation and the contact patch in real time. I also built a physics-informed graph network for tyre endurance: a simulation that used to take four days now runs in real time, at 95% accuracy against physical tests.</p></div>
-</section>
+  <h2 style="margin-top:56px">Scientific machine learning and digital twins (PhD, EPFL)</h2>
+<article class="theme" id="dynamical">
+  <figure class="theme-media"><video class="" src="assets/video/granular_flow.mp4" poster="assets/img/granular_flow.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Granular flow, ground truth vs prediction"></video><figcaption>Result. Red: DEM ground truth. Blue: Dynami-CAL GraphNet rollout.</figcaption></figure>
+  <div>
+    <div class="num">04</div>
+    <h2>Learned simulators that obey the laws of physics</h2>
+    <ul class="pse"><li><b>Problem</b><span>AI-based simulators are fast, but they break basic physical laws and their errors grow over long rollouts.</span></li><li><b>Approach</b><span>Dynami-CAL GraphNet builds Newton's third law into the structure of message passing, so linear and angular momentum are conserved by design, including for non-central interactions.</span></li><li><b>Result</b><span>Trained on 60 particles, it ran a 2,073-particle granular flow for 16,000 steps with no retraining. The same model works for charged bodies, proteins and human motion. Published in Nature Communications (2026); EPFL patent family; EPFL News feature.</span></li></ul>
+    <div class="btns"><a class="btn hl" href="https://doi.org/10.1038/s41467-025-67802-5" target="_blank" rel="noopener">Paper</a><a class="btn" href="https://github.com/vinaySHARMA-mech/DynamicalGraphNet-DEM" target="_blank" rel="noopener">Code</a><a class="btn" href="https://news.epfl.ch/news/new-ai-algorithm-is-designed-to-obey-the-laws-of-p" target="_blank" rel="noopener">EPFL News</a></div>
+  </div>
+</article>
+<article class="theme" id="bearing">
+  <figure class="theme-media"><video class="" src="assets/video/bearing_gns_vs_equieuler.mp4" poster="assets/img/bearing_gns_vs_equieuler.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Black-box GNN vs Equi-Euler GraphNet"></video><video class="" src="assets/video/bearing_unseen_3000rpm.mp4" poster="assets/img/bearing_unseen_3000rpm.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Unseen operating condition"></video><figcaption>Result. Top: a black-box GNN diverges while Equi-Euler GraphNet tracks the multiphysics ground truth. Bottom: a 15-roller bearing at 19 kN and 3,000 rpm, ground truth vs Equi-Euler GraphNet.</figcaption></figure>
+  <div>
+    <div class="num">05</div>
+    <h2>Digital twin of industrial bearings, with SKF</h2>
+    <ul class="pse"><li><b>Problem</b><span>Forces inside a running bearing cannot be measured, and detailed multiphysics simulation is slow.</span></li><li><b>Approach</b><span>I co-led the EPFL–SKF collaboration. Equi-Euler GraphNet is an equivariant graph network, informed by the bearing's temporal dynamics, that predicts both the forces on and the motion of every roller.</span></li><li><b>Result</b><span>200 times faster than the multiphysics solver, and accurate for loads, speeds and bearings not seen in training. Published in Mechanical Systems and Signal Processing (2025), with two joint publications with SKF.</span></li></ul>
+    <div class="btns"><a class="btn hl" href="https://doi.org/10.1016/j.ymssp.2025.113533" target="_blank" rel="noopener">Paper</a><a class="btn" href="https://doi.org/10.36001/phmconf.2023.v15i1.3467" target="_blank" rel="noopener">PHM 2023</a></div>
+  </div>
+</article>
+<article class="theme" id="newmark">
+  <figure class="theme-media"><video class="" src="assets/video/beam_rollout.mp4" poster="assets/img/beam_rollout.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Beam rollout, FEA ground truth vs prediction"></video><div class="pair"><video class="" src="assets/video/walking_gt_vs_pred.mp4" poster="assets/img/walking_gt_vs_pred.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Human walking, ground truth vs prediction"></video><img src="assets/img/joint_loads.jpg" alt="Inferred knee moments vs inverse dynamics" loading="lazy"></div><figcaption>Results. Top: FEA ground truth (left) vs learned rollout (right). Bottom left: walking, ground truth (blue) vs predicted (red). Bottom right: inferred knee moments against inverse dynamics.</figcaption></figure>
+  <div>
+    <div class="num">06</div>
+    <h2>Coarse time steps and hidden internal forces</h2>
+    <ul class="pse"><li><b>Problem</b><span>Learned simulators need very small time steps, and the forces inside a structure or a body usually cannot be measured.</span></li><li><b>Approach</b><span>A graph network that follows the implicit Newmark-β time-stepping of engineering solvers, with response operators that solve for the internal forces.</span></li><li><b>Result</b><span>It steps 22 to 44 times beyond the explicit stability limit with under 1% error, and recovers hip and knee joint loads from walking motion alone (r = 0.94 and 0.87). Preprint, under review.</span></li></ul>
+    <div class="btns"><a class="btn hl" href="https://arxiv.org/abs/2609.30344" target="_blank" rel="noopener">arXiv</a><a class="btn" href="https://github.com/vinaySHARMA-mech/newmark-beta-DGN-update" target="_blank" rel="noopener">Code</a></div>
+  </div>
+</article>
+<article class="theme" id="wave">
+  <figure class="theme-media"><img src="assets/img/wavegraphnet.jpg" alt="WaveGraphNet inverse-forward loop" loading="lazy"></figure>
+  <div>
+    <div class="num">07</div>
+    <h2>Damage detection in aerospace composites</h2>
+    <ul class="pse"><li><b>Problem</b><span>Finding hidden damage in carbon-fibre panels from a few guided-wave sensors is imprecise.</span></li><li><b>Approach</b><span>WaveGraphNet proposes a damage location with an inverse model, then checks it against the physics of the sensor signals with a forward model.</span></li><li><b>Result</b><span>Location error halved, up to 44% below the standard baseline, with no false positives. Preprint under review; code is open.</span></li></ul>
+    <div class="btns"><a class="btn hl" href="https://arxiv.org/abs/2605.20311" target="_blank" rel="noopener">arXiv</a><a class="btn" href="https://github.com/vinaySHARMA-mech/WaveGraphNet" target="_blank" rel="noopener">Code</a></div>
+  </div>
+</article>
 
-<h2>Machine learning for physical systems (PhD)</h2>
-<section class="rsec" id="dynamical">
-<h3>Momentum-conserving graph networks</h3>
-<figure><video src="assets/video/granular_flow.mp4" poster="assets/img/granular_flow.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Granular flow"></video><figcaption>Red: DEM simulation. Blue: Dynami-CAL GraphNet.</figcaption></figure>
-<div><p>Learned simulators are fast, but they usually violate conservation laws, and their errors grow during long simulations. Dynami-CAL GraphNet builds Newton's third law into message passing, so linear and angular momentum are conserved exactly, including for non-central interactions. Trained on 60 particles, it simulated a granular flow of 2,073 particles over 16,000 steps without retraining. It also works for charged bodies, proteins and human motion.</p><p><a href="https://doi.org/10.1038/s41467-025-67802-5">Nature Communications (2026)</a> / <a href="https://github.com/vinaySHARMA-mech/DynamicalGraphNet-DEM">code</a> / <a href="https://news.epfl.ch/news/new-ai-algorithm-is-designed-to-obey-the-laws-of-p">EPFL News</a> / EPFL patent family (EP4764895, WO2026/132085)</p></div>
-</section>
-<section class="rsec" id="bearing">
-<h3>Digital twin of a roller bearing, with SKF</h3>
-<figure><video src="assets/video/bearing_gns_vs_equieuler.mp4" poster="assets/img/bearing_gns_vs_equieuler.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Bearing comparison"></video><video src="assets/video/bearing_unseen_3000rpm.mp4" poster="assets/img/bearing_unseen_3000rpm.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Bearing at 3000 rpm"></video><figcaption>Top: ground truth, a black-box graph network that diverges, and Equi-Euler GraphNet. Bottom: 15-roller bearing at 19 kN and 3,000 rpm.</figcaption></figure>
-<div><p>The forces inside a running bearing cannot be measured, and multiphysics simulation is slow. In a collaboration between EPFL and SKF that I co-led, I developed Equi-Euler GraphNet, an equivariant graph network that predicts the motion of every roller and the forces acting on it. It is about 200 times faster than the multiphysics solver and stays accurate for loads, speeds and bearing designs outside the training data.</p><p><a href="https://doi.org/10.1016/j.ymssp.2025.113533">Mechanical Systems and Signal Processing (2025)</a> / <a href="https://doi.org/10.36001/phmconf.2023.v15i1.3467">PHM 2023</a></p></div>
-</section>
-<section class="rsec" id="newmark">
-<h3>Large time steps and internal forces</h3>
-<figure><video src="assets/video/beam_rollout.mp4" poster="assets/img/beam_rollout.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Beam rollout"></video><div class="pair"><video src="assets/video/walking_gt_vs_pred.mp4" poster="assets/img/walking_gt_vs_pred.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Gait"></video><img src="assets/img/joint_loads.jpg" alt="Knee moments, predicted against inverse dynamics" loading="lazy"></div><figcaption>Top: finite-element ground truth (left) and learned rollout (right). Bottom: gait, motion capture in blue and prediction in red; knee moments against inverse dynamics.</figcaption></figure>
-<div><p>Learned simulators normally need very small time steps, and they say nothing about internal forces. This model follows Newmark-β implicit time integration and solves for internal forces with learned response operators. It runs 22 to 44 times above the explicit stability limit with under 1% error. From walking motion alone, it estimates hip and knee moments that correlate with inverse dynamics at r = 0.94 and 0.87.</p><p><a href="https://arxiv.org/abs/2609.30344">arXiv:2609.30344</a> / <a href="https://github.com/vinaySHARMA-mech/newmark-beta-DGN-update">code</a></p></div>
-</section>
-<section class="rsec" id="wave">
-<h3>Damage detection in composite panels</h3>
-<figure><img src="assets/img/wavegraphnet.jpg" alt="WaveGraphNet" loading="lazy"></figure>
-<div><p>WaveGraphNet locates damage in carbon-fibre panels from a few guided-wave sensors. An inverse model proposes a location, and a forward model checks whether the sensor signals it would produce match the measured ones. The localization error is half that of the standard baseline, up to 44% lower, with no false positives.</p><p><a href="https://arxiv.org/abs/2605.20311">arXiv:2605.20311</a> / <a href="https://github.com/vinaySHARMA-mech/WaveGraphNet">code</a></p></div>
-</section>
+  <section>
+    <h2>Earlier industrial projects</h2>
+    <div class="cards">
+      <div class="card"><div class="meta">Michelin · Spain</div><h3>4 km test track for tread damage</h3><p>Led the team that designed a 4 km track to reproduce real-road tread damage on demand. It was used to validate simulation damage criteria and is still in use.</p></div>
+      <div class="card"><div class="meta">Michelin · Pune</div><h3>Research team lead, tyre performance</h3><p>Recruited and led eight researchers, several with PhDs, and set the research plan, priorities and budget. I was Michelin's worldwide representative for data-driven engineering.</p></div>
+      <div class="card"><div class="meta">Michelin · training</div><h3>Fracture and tyre-mechanics courses</h3><p>Designed and taught a six-month course in tyre mechanics and simulation, and an advanced fracture course for senior and principal researchers.</p></div>
+    </div>
+  </section>
+</div>
 
 </main>
-<footer class="container foot">
-  Last updated December 2026.
+<footer class="site-footer">
+  <div class="wrap">
+    <div>&copy; 2026 Vinay Sharma &middot; Lausanne, Switzerland &middot; Last updated December 2026</div>
+    <div class="social">
+      <a class="icon-btn" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#118;&#115;&#104;&#97;&#114;&#109;&#97;&#46;&#109;&#101;&#99;&#104;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a>
+      <a class="icon-btn" href="https://scholar.google.com/citations?user=Irg43aIAAAAJ&hl=en" aria-label="Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9.5l4 2.36V17c2 2.2 4.4 3 7 3s5-.8 7-3v-5.14l2-1.18V16h2V9.5L12 3Zm0 2.3 7.06 4.2L12 13.7 4.94 9.5 12 5.3ZM7 13.05l5 2.95 5-2.95v3.13c-1.4 1.3-3.1 1.82-5 1.82s-3.6-.52-5-1.82v-3.13Z"/></svg></a>
+      <a class="icon-btn" href="https://github.com/vinaySHARMA-mech" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+      <a class="icon-btn" href="https://www.linkedin.com/in/vinay-sharma-75b48279" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4V9.5Z"/></svg></a>
+      <a class="icon-btn" href="https://orcid.org/0009-0005-1151-4634" aria-label="ORCID"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M8.5 10v7M8.5 7.2v.1M11.5 10v7h2.2a3.5 3.5 0 0 0 0-7h-2.2Z" stroke-linecap="round"/></svg></a>
+    </div>
+  </div>
 </footer>
 <script src="assets/js/main.js"></script>
 <script data-goatcounter="https://vinaysharma.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
