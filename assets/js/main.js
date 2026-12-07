@@ -1,20 +1,5 @@
-// Theme toggle, mobile menu, research slideshow, and video playback management.
+// Slideshow and video playback.
 (function () {
-  var root = document.documentElement;
-  var themeBtn = document.getElementById('theme-btn');
-  if (themeBtn) themeBtn.addEventListener('click', function () {
-    var t = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    root.dataset.theme = t;
-    localStorage.setItem('theme', t);
-  });
-
-  var menuBtn = document.getElementById('menu-btn');
-  var nav = document.getElementById('nav');
-  if (menuBtn && nav) menuBtn.addEventListener('click', function () {
-    var open = nav.classList.toggle('open');
-    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Play inline looping videos only while visible (saves CPU/battery); none at all for reduced motion.
