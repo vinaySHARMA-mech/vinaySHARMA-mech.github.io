@@ -69,8 +69,8 @@
   <div class="slide-text"><span class="tag">Nature Communications, 2026</span><h3>Granular flow with a momentum-conserving graph network</h3><p>Red is the DEM simulation, blue is Dynami-CAL GraphNet. The network was trained on 60 particles; this flow has 2,073.</p><div class="metric">16,000 steps without retraining</div><a class="more" href="publications.html#dynamical">Read more</a></div>
 </div>
 <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 11">
-  <div class="slide-media"><video data-src="assets/video/bearing_gns_vs_equieuler.mp4" poster="assets/img/bearing_gns_vs_equieuler.jpg" muted loop playsinline preload="none" aria-label="Digital twin of a roller bearing"></video></div>
-  <div class="slide-text"><span class="tag">With SKF</span><h3>Digital twin of a roller bearing</h3><p>Ground truth, a black-box graph network and Equi-Euler GraphNet side by side. The black-box model drifts away from the ground truth.</p><div class="metric">About 200 times faster than the multiphysics solver</div><a class="more" href="publications.html#equieuler">Read more</a></div>
+  <div class="slide-media"><video data-src="assets/video/bearing_interp.mp4" poster="assets/img/bearing_interp.jpg" muted loop playsinline preload="none" aria-label="Digital twin of a roller bearing"></video></div>
+  <div class="slide-text"><span class="tag">With SKF</span><h3>Digital twin of a roller bearing</h3><p>Bearing with 13 rollers at 600 rpm, a speed not seen in training, under a load step from 13 to 26 kN. Ground truth and Equi-Euler GraphNet side by side: roller loads, the contact force on one roller and the ground reaction force.</p><div class="metric">About 200 times faster than the multiphysics solver</div><a class="more" href="research.html#bearing">Read more</a></div>
 </div>
 <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 11">
   <div class="slide-media"><video data-src="assets/video/beam_rollout.mp4" poster="assets/img/beam_rollout.jpg" muted loop playsinline preload="none" aria-label="Large time steps for structural dynamics"></video></div>
@@ -153,8 +153,8 @@
         <div class="rcard-body"><span class="rcard-tag">M.Tech. work, illustration</span><h3>Shocks and shear layers</h3><p>A genuinely two-dimensional Riemann solver for compressible flow (JCP 2015).</p><span class="rcard-more">See the research</span></div>
       </a>
       <a class="rcard" href="research.html#bearing">
-        <div class="rcard-media"><video class="" src="assets/video/bearing_gns_vs_equieuler.mp4" poster="assets/img/bearing_gns_vs_equieuler.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Digital twin of a roller bearing"></video></div>
-        <div class="rcard-body"><span class="rcard-tag">With SKF, learned model</span><h3>Digital twin of a roller bearing</h3><p>About 200 times faster than the multiphysics solver, while a black-box model drifts away.</p><span class="rcard-more">See the research</span></div>
+        <div class="rcard-media"><video class="" src="assets/video/bearing_interp.mp4" poster="assets/img/bearing_interp.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Digital twin of a roller bearing"></video></div>
+        <div class="rcard-body"><span class="rcard-tag">With SKF, solver vs learned model</span><h3>Digital twin of a roller bearing</h3><p>Roller motion and contact forces at a speed it never saw in training, about 200 times faster than the multiphysics solver.</p><span class="rcard-more">See the research</span></div>
       </a>
       <a class="rcard" href="research.html#twin">
         <div class="rcard-media"><video class="" src="assets/video/twin_tyre.mp4" poster="assets/img/twin_tyre.jpg" autoplay muted loop playsinline preload="metadata" aria-label="When one twin tyre goes flat"></video></div>
