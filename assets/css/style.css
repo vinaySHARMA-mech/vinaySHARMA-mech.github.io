@@ -1,17 +1,17 @@
 /* Vinay Sharma — personal site. Hand-written static CSS, no framework. */
 :root {
-  --bg: #fbfaf7;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-2: #f3f1ec;
-  --ink: #18202e;
-  --ink-2: #4a5263;
-  --ink-3: #7a8193;
-  --line: #e4e0d8;
-  --navy: #1f3a68;
-  --accent: #b4372f;
-  --accent-soft: #f6e4e1;
-  --navy-soft: #e3e9f3;
-  --shadow: 0 1px 2px rgba(24, 32, 46, .05), 0 8px 24px rgba(24, 32, 46, .06);
+  --surface-2: #f4f5f7;
+  --ink: #1c1e21;
+  --ink-2: #4a4f57;
+  --ink-3: #6e737b;
+  --line: #e2e4e8;
+  --navy: #1b4f8a;
+  --accent: #1b4f8a;
+  --accent-soft: #e7eef7;
+  --navy-soft: #edf1f6;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 4px 14px rgba(0, 0, 0, .05);
   --radius: 14px;
   --maxw: 1080px;
   --serif: "Source Serif 4", "Iowan Old Style", Georgia, serif;
@@ -19,17 +19,17 @@
   color-scheme: light;
 }
 [data-theme="dark"] {
-  --bg: #11151d;
-  --surface: #171c26;
-  --surface-2: #1d2330;
-  --ink: #e8e6e1;
-  --ink-2: #b4b8c3;
-  --ink-3: #868c9a;
-  --line: #2a3140;
-  --navy: #9db7e6;
-  --accent: #ee7d6f;
-  --accent-soft: #3a2422;
-  --navy-soft: #1f2a3d;
+  --bg: #15171a;
+  --surface: #1c1f23;
+  --surface-2: #23272c;
+  --ink: #e6e7e9;
+  --ink-2: #b3b7bd;
+  --ink-3: #8a8f96;
+  --line: #2f3338;
+  --navy: #8fb6e8;
+  --accent: #8fb6e8;
+  --accent-soft: #23303f;
+  --navy-soft: #222b36;
   --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
   color-scheme: dark;
 }
