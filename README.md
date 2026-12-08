@@ -15,7 +15,7 @@ Plain static HTML/CSS/JS with no build step and no framework (`.nojekyll` turns 
 
 ## Assets
 
-- `assets/video/*.mp4`: looping animations shown on the pages. Results come from the PhD defense slides; the `anim_*` and `research_overview` clips are illustrative simulations rendered for this site.
+- `assets/video/*.mp4`: looping animations shown on the pages. Results come from the PhD defense slides. The `anim_*`, `research_overview`, `tyre_cleat`, `rim_crack`, `twin_tyre` and `dem_hopper` clips are illustrations rendered for this site.
 - `assets/img/*.jpg`: poster frames and still figures.
 - `assets/gif/*.gif`: GIF versions of the overview animations, for use in slides and social posts.
 

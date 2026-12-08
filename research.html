@@ -52,22 +52,49 @@
     <div class="btns"><a class="btn hl" href="https://arxiv.org/abs/2609.30344" target="_blank" rel="noopener">arXiv preprint</a><a class="btn" href="#newmark">Large time steps</a></div>
   </div>
 </article>
-<article class="theme" id="fracture">
-  <figure class="theme-media"><video class="" src="assets/video/anim_fracture.mp4" poster="assets/img/anim_fracture.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Fatigue crack growth"></video><figcaption>Illustration: crack-tip stress under cyclic loading, and crack length against load cycles.</figcaption></figure>
+<article class="theme" id="impact">
+  <figure class="theme-media"><video class="" src="assets/video/tyre_cleat.mp4" poster="assets/img/tyre_cleat.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Tyre rolling over a cleat, coloured by strain"></video><figcaption>Illustration made for this page, not a Michelin model: a 2D tyre mesh rolled quasi-statically over a cleat at fixed axle height, coloured by strain.</figcaption></figure>
   <div>
     <div class="num">03</div>
-    <h2>Fracture, fatigue and rupture</h2>
-    <ul class="pse"><li><b>Problem</b><span>Finding out when and where a tyre cracks, or how it ruptures under a severe impact, meant building and testing each design.</span></li><li><b>Approach</b><span>I led 12 engineers in India, France and Spain on large-deformation rupture simulation in ABAQUS Explicit and Michelin's in-house solver, a EUR 400k project. I also wrote crack simulation software with a graphical interface that predicts the mileage at which a crack starts, where it starts and which way it grows.</span></li><li><b>Result</b><span>The rupture simulations were validated against physical tests and are used in tyre design. The crack software is used across Michelin sites. In one concept project it saved about EUR 0.5 million in prototypes, and it won the Michelin Trendsetter Award in 2020.</span></li></ul>
+    <h2>High-deformation tyre simulation</h2>
+    <ul class="pse"><li><b>Problem</b><span>When a tyre hits an obstacle such as a kerb or a pothole, it deforms far beyond the range of standard tyre simulations, and rupture was studied mostly by building and testing tyres.</span></li><li><b>Approach</b><span>At Michelin I led an international team of 12 researchers in India, France and Spain (a EUR 400k project) to develop numerical methods for high-deformation tyre simulation. We built ABAQUS Explicit simulations at two scales, the whole tyre and the cable–rubber scale of the reinforcements, and quasi-static simulations with imposed large strains. We designed test-track trials to validate them. On top of the FE results we trained a physics-informed AI model that predicts the energy a tyre can absorb before it breaks.</span></li><li><b>Result</b><span>The simulations were validated against physical tests and adopted in tyre design. A single obstacle-impact simulation took four days; the AI model gives the answer in real time, with 95% accuracy against physical tests.</span></li></ul>
+    <div class="btns"></div>
+  </div>
+</article>
+<article class="theme" id="rimcrack">
+  <figure class="theme-media"><video class="" src="assets/video/rim_crack.mp4" poster="assets/img/rim_crack.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Crack initiation and growth in the tyre rim area"></video><figcaption>Illustration made for this page: the bead area bends over the rim flange, damage builds up where the tyre leaves the flange, a crack starts and grows, and designs are ranked by predicted life. Values are illustrative.</figcaption></figure>
+  <div>
+    <div class="num">04</div>
+    <h2>Fatigue cracking in the rim area</h2>
+    <ul class="pse"><li><b>Problem</b><span>Cracks that start in the rim area after many load cycles limit tyre durability. Comparing rim-area designs and materials meant building and testing tyres.</span></li><li><b>Approach</b><span>This was my own project. I developed a crack initiation simulation for the rim area based on critical-plane analysis, with a phenomenological model of crack growth rate against energy release rate. I extended the Paris law to account for rubber ageing. I wrote the whole tool in Python, including a GUI in which the user picks a tyre, the rim-area materials and the operating conditions.</span></li><li><b>Result</b><span>The tool predicts the number of cycles to failure, and its rankings matched the performance of real tyres. It is used across Michelin sites to optimise designs and materials for durability. On one concept project it ranked the options without new tyre builds, saving about EUR 0.5 million, and it received the Michelin Trendsetter Award in 2020.</span></li></ul>
     <div class="btns"><a class="btn" href="talks.html">Talks &amp; awards</a></div>
+  </div>
+</article>
+<article class="theme" id="twin">
+  <figure class="theme-media"><video class="" src="assets/video/twin_tyre.mp4" poster="assets/img/twin_tyre.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Twin tyres: one loses pressure and rubs against the other"></video><figcaption>Illustration made for this page, not an FE result: cross-section of twin tyres at the contact patch. The inner tyre loses pressure, rubs against the outer tyre and cracks at the shoulder.</figcaption></figure>
+  <div>
+    <div class="num">05</div>
+    <h2>Twin-tyre shoulder failure</h2>
+    <ul class="pse"><li><b>Problem</b><span>On twin (dual) tyres, when one tyre loses pressure its sidewall bulges into the neighbouring tyre. The two tyres rub against each other and the shoulder fails by fatigue.</span></li><li><b>Approach</b><span>I developed the finite-element simulation of this failure: the loss of pressure, the contact between the two tyres, and the resulting fatigue loading at the shoulder.</span></li></ul>
+    <div class="btns"></div>
   </div>
 </article>
 <article class="theme" id="materials">
   <figure class="theme-media"><video class="" src="assets/video/anim_tyre.mp4" poster="assets/img/anim_tyre.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Rolling tyre and rubber hysteresis"></video><figcaption>Illustration: rolling tyre with its contact pressure, and the hysteresis loop of a tread element.</figcaption></figure>
   <div>
-    <div class="num">04</div>
+    <div class="num">06</div>
     <h2>Rubber and tyre material modelling</h2>
-    <ul class="pse"><li><b>Problem</b><span>Rubber changes as it cures, heats up and ages, which simple material models ignore. Detailed tyre simulations are also too slow for design studies.</span></li><li><b>Approach</b><span>I developed models for curing, time-dependent (viscoelastic) stiffness and ageing under heat, load and oxygen. I also built a reduced-order tyre model, trained on finite-element data, that runs in real time, and a physics-informed graph network that predicts tyre endurance directly.</span></li><li><b>Result</b><span>One simulation of a tyre hitting an obstacle took four days; the endurance model answers in real time, with 95% accuracy against physical tests. I also started, and co-supervised, a Michelin-supported joint PhD on rubber ageing at the IIT Bombay–Monash Research Academy.</span></li></ul>
+    <ul class="pse"><li><b>Problem</b><span>Rubber changes as it cures, heats up and ages, which simple material models ignore. Detailed tyre simulations are also too slow for real-time use.</span></li><li><b>Approach</b><span>I developed models for curing, time-dependent (viscoelastic) stiffness and ageing under heat, load and oxygen. I also built a reduced-order tyre model, using physics-informed AI trained on finite-element data.</span></li><li><b>Result</b><span>The reduced-order model predicts tyre deformation and the contact patch under load in real time. I also started, and co-supervised, a Michelin-supported joint PhD on rubber ageing at the IIT Bombay–Monash Research Academy.</span></li></ul>
     <div class="btns"></div>
+  </div>
+</article>
+<article class="theme" id="dem">
+  <figure class="theme-media"><video class="" src="assets/video/dem_hopper.mp4" poster="assets/img/dem_hopper.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Discrete-element simulation of a hopper discharging"></video><figcaption>Illustration made for this page: 2D DEM of a hopper discharging, particles coloured by their starting layer. My own simulations were 3D, in MFiX-DEM.</figcaption></figure>
+  <div>
+    <div class="num">07</div>
+    <h2>Granular flows with DEM</h2>
+    <ul class="pse"><li><b>Problem</b><span>Learned simulators for granular materials need ground-truth data with many particles, frictional contacts and moving walls.</span></li><li><b>Approach</b><span>I ran discrete-element (DEM) simulations of granular flows in MFiX-DEM and generated the training and test data for Dynami-CAL GraphNet myself, including the rotating cylindrical hopper.</span></li><li><b>Result</b><span>Dynami-CAL GraphNet was trained on 60 spheres in a stationary box and tested on 2,073 spheres in the rotating hopper over 16,000 steps (results in section 08).</span></li></ul>
+    <div class="btns"><a class="btn" href="#dynamical">Momentum-conserving graph networks</a></div>
   </div>
 </article>
 
@@ -75,7 +102,7 @@
 <article class="theme" id="dynamical">
   <figure class="theme-media"><video class="" src="assets/video/granular_flow.mp4" poster="assets/img/granular_flow.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Granular flow, ground truth vs prediction"></video><figcaption>Red: DEM simulation. Blue: Dynami-CAL GraphNet.</figcaption></figure>
   <div>
-    <div class="num">05</div>
+    <div class="num">08</div>
     <h2>Momentum-conserving graph networks</h2>
     <ul class="pse"><li><b>Problem</b><span>Learned simulators are fast, but they usually violate conservation laws, and their errors grow over long simulations.</span></li><li><b>Approach</b><span>Dynami-CAL GraphNet builds Newton's third law into message passing, so linear and angular momentum are conserved exactly, including for non-central interactions.</span></li><li><b>Result</b><span>Trained on 60 particles, it simulated a granular flow of 2,073 particles over 16,000 steps without retraining. It also works for charged bodies, proteins and human motion. Published in Nature Communications (2026); EPFL has filed a patent on the method.</span></li></ul>
     <div class="btns"><a class="btn hl" href="https://doi.org/10.1038/s41467-025-67802-5" target="_blank" rel="noopener">Paper</a><a class="btn" href="https://github.com/vinaySHARMA-mech/DynamicalGraphNet-DEM" target="_blank" rel="noopener">Code</a><a class="btn" href="https://news.epfl.ch/news/new-ai-algorithm-is-designed-to-obey-the-laws-of-p" target="_blank" rel="noopener">EPFL News</a></div>
@@ -84,7 +111,7 @@
 <article class="theme" id="bearing">
   <figure class="theme-media"><video class="" src="assets/video/bearing_gns_vs_equieuler.mp4" poster="assets/img/bearing_gns_vs_equieuler.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Black-box GNN vs Equi-Euler GraphNet"></video><video class="" src="assets/video/bearing_unseen_3000rpm.mp4" poster="assets/img/bearing_unseen_3000rpm.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Unseen operating condition"></video><figcaption>Top: ground truth, a black-box graph network that diverges, and Equi-Euler GraphNet. Bottom: 15-roller bearing at 19 kN and 3,000 rpm.</figcaption></figure>
   <div>
-    <div class="num">06</div>
+    <div class="num">09</div>
     <h2>Digital twin of a roller bearing, with SKF</h2>
     <ul class="pse"><li><b>Problem</b><span>The forces inside a running bearing cannot be measured, and multiphysics simulation is slow.</span></li><li><b>Approach</b><span>I co-led the EPFL–SKF collaboration and developed Equi-Euler GraphNet, an equivariant graph network that predicts the motion of every roller and the forces acting on it.</span></li><li><b>Result</b><span>About 200 times faster than the multiphysics solver, and accurate for loads, speeds and bearing designs outside the training data. Published in Mechanical Systems and Signal Processing (2025); two papers with SKF in total.</span></li></ul>
     <div class="btns"><a class="btn hl" href="https://doi.org/10.1016/j.ymssp.2025.113533" target="_blank" rel="noopener">Paper</a><a class="btn" href="https://doi.org/10.36001/phmconf.2023.v15i1.3467" target="_blank" rel="noopener">PHM 2023</a></div>
@@ -93,7 +120,7 @@
 <article class="theme" id="newmark">
   <figure class="theme-media"><video class="" src="assets/video/beam_rollout.mp4" poster="assets/img/beam_rollout.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Beam rollout, FEA ground truth vs prediction"></video><div class="pair"><video class="" src="assets/video/walking_gt_vs_pred.mp4" poster="assets/img/walking_gt_vs_pred.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Human walking, ground truth vs prediction"></video><img src="assets/img/joint_loads.jpg" alt="Inferred knee moments vs inverse dynamics" loading="lazy"></div><figcaption>Top: finite-element ground truth (left) and learned model (right). Bottom left: gait, motion capture in blue and prediction in red. Bottom right: knee moments against inverse dynamics.</figcaption></figure>
   <div>
-    <div class="num">07</div>
+    <div class="num">10</div>
     <h2>Large time steps and internal forces</h2>
     <ul class="pse"><li><b>Problem</b><span>Learned simulators need very small time steps, and they say nothing about the forces inside a structure or a body.</span></li><li><b>Approach</b><span>Newmark-β-DGN advances the state with a semi-implicit update modelled on Newmark-β time integration, using learned momentum fluxes and matrix-valued response operators. A virtual hub node couples the whole system in each step.</span></li><li><b>Result</b><span>On a clamped beam it steps 22 times past the explicit stability limit (44 times on a refined mesh), and its error stays within about 1% of the beam length over a 95-step rollout. Trained without any force or moment labels, the forces it infers from walking kinematics track hip and knee moments from inverse dynamics (r = 0.94 and 0.87). Preprint, under review.</span></li></ul>
     <div class="btns"><a class="btn hl" href="https://arxiv.org/abs/2609.30344" target="_blank" rel="noopener">arXiv</a><a class="btn" href="https://github.com/vinaySHARMA-mech/newmark-beta-DGN-update" target="_blank" rel="noopener">Code</a></div>
@@ -102,7 +129,7 @@
 <article class="theme" id="wave">
   <figure class="theme-media"><img src="assets/img/wavegraphnet.jpg" alt="WaveGraphNet inverse-forward loop" loading="lazy"></figure>
   <div>
-    <div class="num">08</div>
+    <div class="num">11</div>
     <h2>Damage detection in composite panels</h2>
     <ul class="pse"><li><b>Problem</b><span>Learned models for locating damage in carbon-fibre plates from a few guided-wave sensors are trained on a limited set of damage locations, and they generalize poorly to regions of the plate they have not seen.</span></li><li><b>Approach</b><span>WaveGraphNet treats the transducers as nodes of a graph and the sensor paths as edges. An inverse branch predicts a damage location. At test time, a separately trained forward branch predicts the signal pattern for that location, and the location is corrected by gradient descent until the predicted and measured patterns agree.</span></li><li><b>Result</b><span>Tested on the OGW-1 benchmark with whole regions of the plate held out from training, it has the lowest localization error of all compared methods, including the training-free RAPID method. The correction step reduces the error by 24 to 68%, 50% on average. Preprint under review; the code is public.</span></li></ul>
     <div class="btns"><a class="btn hl" href="https://arxiv.org/abs/2605.20311" target="_blank" rel="noopener">arXiv</a><a class="btn" href="https://github.com/vinaySHARMA-mech/WaveGraphNet" target="_blank" rel="noopener">Code</a></div>

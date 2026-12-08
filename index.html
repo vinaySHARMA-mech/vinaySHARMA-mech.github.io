@@ -64,35 +64,47 @@
     <div class="section-title"><h2>Research</h2><a href="research.html">Research page</a></div>
     <div class="showcase" id="showcase" aria-roledescription="carousel" aria-label="Research highlights">
       <div class="slides">
-<div class="slide active" role="group" aria-roledescription="slide" aria-label="1 of 8">
+<div class="slide active" role="group" aria-roledescription="slide" aria-label="1 of 11">
   <div class="slide-media"><video data-src="assets/video/granular_flow.mp4" poster="assets/img/granular_flow.jpg" muted loop playsinline preload="none" aria-label="Granular flow with a momentum-conserving graph network"></video></div>
   <div class="slide-text"><span class="tag">Nature Communications, 2026</span><h3>Granular flow with a momentum-conserving graph network</h3><p>Red is the DEM simulation, blue is Dynami-CAL GraphNet. The network was trained on 60 particles; this flow has 2,073.</p><div class="metric">16,000 steps without retraining</div><a class="more" href="publications.html#dynamical">Read more</a></div>
 </div>
-<div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 8">
+<div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 11">
   <div class="slide-media"><video data-src="assets/video/bearing_gns_vs_equieuler.mp4" poster="assets/img/bearing_gns_vs_equieuler.jpg" muted loop playsinline preload="none" aria-label="Digital twin of a roller bearing"></video></div>
   <div class="slide-text"><span class="tag">With SKF</span><h3>Digital twin of a roller bearing</h3><p>Ground truth, a black-box graph network and Equi-Euler GraphNet side by side. The black-box model drifts away from the ground truth.</p><div class="metric">About 200 times faster than the multiphysics solver</div><a class="more" href="publications.html#equieuler">Read more</a></div>
 </div>
-<div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 8">
+<div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 11">
   <div class="slide-media"><video data-src="assets/video/beam_rollout.mp4" poster="assets/img/beam_rollout.jpg" muted loop playsinline preload="none" aria-label="Large time steps for structural dynamics"></video></div>
   <div class="slide-text"><span class="tag">Preprint, 2026</span><h3>Large time steps for structural dynamics</h3><p>Left: finite-element ground truth. Right: a graph network that follows Newmark-β implicit integration, with a time step 22 times the explicit stability limit.</p><div class="metric">Error within about 1% of the beam length over 95 steps</div><a class="more" href="publications.html#newmark">Read more</a></div>
 </div>
-<div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 8">
+<div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 11">
   <div class="slide-media"><video data-src="assets/video/walking_gt_vs_pred.mp4" poster="assets/img/walking_gt_vs_pred.jpg" muted loop playsinline preload="none" aria-label="Joint loads from walking motion"></video></div>
   <div class="slide-text"><span class="tag">Preprint, 2026</span><h3>Joint loads from walking motion</h3><p>The same model estimates internal forces that no sensor measures. Blue is motion capture, red is the prediction.</p><div class="metric">Hip and knee moments: r = 0.94 and 0.87</div><a class="more" href="publications.html#newmark">Read more</a></div>
 </div>
-<div class="slide" role="group" aria-roledescription="slide" aria-label="5 of 8">
+<div class="slide" role="group" aria-roledescription="slide" aria-label="5 of 11">
   <div class="slide-media"><video data-src="assets/video/anim_cfd.mp4" poster="assets/img/anim_cfd.jpg" muted loop playsinline preload="none" aria-label="Riemann solvers for compressible flow"></video></div>
   <div class="slide-text"><span class="tag">CFD</span><h3>Riemann solvers for compressible flow</h3><p>Kelvin–Helmholtz instability, an illustration from a standard finite-volume Euler scheme. My M.Tech. work was a genuinely two-dimensional Riemann solver for these equations.</p><div class="metric">Journal of Computational Physics, 2015</div><a class="more" href="publications.html#jcp">Read more</a></div>
 </div>
-<div class="slide" role="group" aria-roledescription="slide" aria-label="6 of 8">
-  <div class="slide-media"><video data-src="assets/video/anim_fracture.mp4" poster="assets/img/anim_fracture.jpg" muted loop playsinline preload="none" aria-label="Where and when a tyre cracks"></video></div>
-  <div class="slide-text"><span class="tag">Michelin</span><h3>Where and when a tyre cracks</h3><p>Illustration of crack growth under cyclic load. At Michelin I wrote software that predicts the mileage at which a crack starts, where it starts and which way it grows. It is used across Michelin sites.</p><div class="metric">Michelin Trendsetter Award, 2020</div><a class="more" href="research.html#fracture">Read more</a></div>
+<div class="slide" role="group" aria-roledescription="slide" aria-label="6 of 11">
+  <div class="slide-media"><video data-src="assets/video/tyre_cleat.mp4" poster="assets/img/tyre_cleat.jpg" muted loop playsinline preload="none" aria-label="Tyre hitting an obstacle"></video></div>
+  <div class="slide-text"><span class="tag">Michelin</span><h3>Tyre hitting an obstacle</h3><p>Illustration of a tyre mesh rolling over a cleat, coloured by strain. I led a team of 12 researchers on high-deformation tyre simulation in ABAQUS Explicit, from the whole tyre down to the cable–rubber scale.</p><div class="metric">Obstacle impact: from a 4-day simulation to real time</div><a class="more" href="research.html#impact">Read more</a></div>
 </div>
-<div class="slide" role="group" aria-roledescription="slide" aria-label="7 of 8">
+<div class="slide" role="group" aria-roledescription="slide" aria-label="7 of 11">
+  <div class="slide-media"><video data-src="assets/video/rim_crack.mp4" poster="assets/img/rim_crack.jpg" muted loop playsinline preload="none" aria-label="Fatigue cracking in the rim area"></video></div>
+  <div class="slide-text"><span class="tag">Michelin</span><h3>Fatigue cracking in the rim area</h3><p>Illustration of a crack starting where the tyre leaves the rim flange. My own project: critical-plane analysis, a Paris law with rubber ageing, and a Python tool that ranks designs by cycles to failure.</p><div class="metric">Michelin Trendsetter Award, 2020</div><a class="more" href="research.html#rimcrack">Read more</a></div>
+</div>
+<div class="slide" role="group" aria-roledescription="slide" aria-label="8 of 11">
+  <div class="slide-media"><video data-src="assets/video/twin_tyre.mp4" poster="assets/img/twin_tyre.jpg" muted loop playsinline preload="none" aria-label="Twin-tyre shoulder failure"></video></div>
+  <div class="slide-text"><span class="tag">Michelin</span><h3>Twin-tyre shoulder failure</h3><p>Illustration: one of two twin tyres loses pressure, bulges into its neighbour and rubs against it. I developed the FE simulation of this shoulder failure.</p><div class="metric">Loss of pressure, contact and fatigue</div><a class="more" href="research.html#twin">Read more</a></div>
+</div>
+<div class="slide" role="group" aria-roledescription="slide" aria-label="9 of 11">
+  <div class="slide-media"><video data-src="assets/video/dem_hopper.mp4" poster="assets/img/dem_hopper.jpg" muted loop playsinline preload="none" aria-label="Granular flow simulation"></video></div>
+  <div class="slide-text"><span class="tag">DEM</span><h3>Granular flow simulation</h3><p>Illustration of a hopper discharging, coloured by starting layer. I generated the DEM training data for Dynami-CAL GraphNet in MFiX-DEM.</p><div class="metric">Ground truth for the learned simulator</div><a class="more" href="research.html#dem">Read more</a></div>
+</div>
+<div class="slide" role="group" aria-roledescription="slide" aria-label="10 of 11">
   <div class="slide-media"><video data-src="assets/video/anim_tyre.mp4" poster="assets/img/anim_tyre.jpg" muted loop playsinline preload="none" aria-label="Rubber and tyre modelling"></video></div>
-  <div class="slide-text"><span class="tag">Michelin</span><h3>Rubber and tyre modelling</h3><p>Illustration of a rolling tyre and the hysteresis loop of a tread element. I developed models for curing, viscoelastic stiffness and ageing of rubber, and a real-time tyre model.</p><div class="metric">Obstacle-impact endurance: from 4 days to real time</div><a class="more" href="research.html#materials">Read more</a></div>
+  <div class="slide-text"><span class="tag">Michelin</span><h3>Rubber and tyre modelling</h3><p>Illustration of a rolling tyre and the hysteresis loop of a tread element. I developed models for curing, viscoelastic stiffness and ageing of rubber, and a real-time tyre model.</p><div class="metric">Real-time tyre deformation and contact patch</div><a class="more" href="research.html#materials">Read more</a></div>
 </div>
-<div class="slide" role="group" aria-roledescription="slide" aria-label="8 of 8">
+<div class="slide" role="group" aria-roledescription="slide" aria-label="11 of 11">
   <div class="slide-media"><img src="assets/img/wavegraphnet.jpg" alt="Damage detection in composite panels"></div>
   <div class="slide-text"><span class="tag">Preprint, 2026</span><h3>Damage detection in composite panels</h3><p>WaveGraphNet: an inverse model proposes a damage location, and a forward model checks it against the guided-wave signals.</p><div class="metric">Lowest error on all three held-out-region splits</div><a class="more" href="publications.html#wave">Read more</a></div>
 </div>
